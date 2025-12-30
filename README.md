@@ -80,6 +80,5 @@ output_folder = 'outputdetection/foul'   # Output directory for clips
 - numpy
 
 ## 👤 Author
-
-**Touseeq Ahmed**
+- **Muhammad Touseeq AI/ML Engineer**
 - GitHub: [@Touseeq20](https://github.com/Touseeq20)
